@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#e8e0d2">
+    <meta name="description" content="Un pequeño diario de amor creado por Abner para Natzumy.">
+    <title>Abner & Natzumy | Nuestro pequeño universo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="textura"></div>
+    <div class="hearts" id="hearts"></div>
+    <div class="decoracion decoracion-uno">✿</div>
+    <div class="decoracion decoracion-dos">❀</div>
+
+    <main class="container">
+
+        <header class="encabezado-diario">
+            <span>✧ UN DIARIO HECHO CON AMOR ✧</span>
+            <div>ABNER <span class="mini-corazon">♥</span> NATZUMY</div>
+            <small>Una historia que todavía estamos escribiendo</small>
+        </header>
+
+        <section id="inicio" class="pantalla activa">
+            <div class="marco-inicio">
+                <div class="sello">A <span>♥</span> N</div>
+                <p class="etiqueta">PARA MI PERSONA FAVORITA</p>
+                <div class="flor">🌷</div>
+                <p class="subtitulo">Hay algo que quiero compartir contigo...</p>
+                <h1>Para Natzumy,<br>mi lugar bonito en el mundo.</h1>
+                <div class="separador">✦ ❧ ✦</div>
+                <p class="descripcion">
+                    No es un regalo que puedas envolver ni algo que puedas guardar en una caja.
+                    Es una pequeña sorpresa hecha con cariño, pensando en ti y en lo especial
+                    que eres para mí.
+                </p>
+                <button onclick="comenzar()">Abrir nuestro pequeño universo <span>♡</span></button>
+                <p class="firma">Con cariño, Abner · Diciembre 2026</p>
+                <div class="esquina esquina-izquierda">❦</div>
+                <div class="esquina esquina-derecha">❦</div>
+            </div>
+            <p class="nota-inferior">Hecho a mano, con el corazón. 💙</p>
+        </section>
+
+        <section id="quiz" class="pantalla">
+            <div class="numero-pagina">PÁGINA 01 · UNAS PREGUNTITAS</div>
+            <div class="contador" id="contador">Pregunta 1 de 5</div>
+            <div class="emoji" id="emoji">🥰</div>
+            <h2 id="pregunta"></h2>
+            <div id="opciones" class="opciones"></div>
+            <p id="respuesta" class="respuesta"></p>
+            <button id="siguiente" class="oculto" onclick="siguientePregunta()">Continuar <span>♡</span></button>
+            <div class="pie-pagina">Con cada respuesta, una sonrisa más. ✧</div>
+        </section>
+
+        <section id="razones" class="pantalla">
+            <div class="numero-pagina">PÁGINA 02 · DIEZ PEQUEÑOS MOTIVOS</div>
+            <div class="emoji">💌</div>
+            <p class="subtitulo">Podría encontrar muchísimas más...</p>
+            <h1>10 razones por las que eres tan especial</h1>
+            <p class="descripcion">
+                No se trata solamente de lo que haces, sino de la persona tan bonita
+                que eres. Estas son algunas de las razones por las que ocupas
+                un lugar especial en mi corazón.
+            </p>
+            <div id="listaRazones" class="lista-razones"></div>
+            <button onclick="irANosotros()">Conoce a los protagonistas <span>♡</span></button>
+            <div class="pie-pagina">Y aun así, diez razones se quedan cortas. 💙</div>
+        </section>
+
+        <section id="nosotros" class="pantalla">
+            <div class="numero-pagina">PÁGINA 03 · LOS PROTAGONISTAS</div>
+            <div class="emoji">🦋</div>
+            <p class="subtitulo">Dos personas, dos pequeñas historias...</p>
+            <h1>Las personas detrás de este universo</h1>
+            <p class="descripcion">
+                Antes de ser un nosotros, somos dos personas con formas únicas de ver el mundo.
+                Y me encanta que nuestras historias se hayan encontrado.
+            </p>
+
+            <div class="personas">
+                <article class="persona-card">
+                    <div class="cinta cinta-azul">CON CARIÑO</div>
+                    <div class="foto-polaroid">
+                        <div class="foto-marco">
+                            <img src="imagen2.jpg" alt="Fotografía de Abner" class="foto-persona">
+                            <div class="foto-placeholder">
+                                <span>📷</span>
+                                <small>Tu fotografía aquí</small>
+                            </div>
+                        </div>
+                        <p class="nombre-foto">Abner</p>
+                        <span class="corazon-foto">♥</span>
+                    </div>
+                    <h2>Abner 💙</h2>
+                    <p class="descripcion-persona">
+                       Soy un chico atento, cariñoso y bastante romántico, pero con su toque pendejo y ocurrente. 😎✨ Me encanta molestarte de cariño, sacarte sonrisas y estar siempre pendiente de ti. 🩷 No seré perfecto, pero contigo siempre voy con todo. 💕
+                    </p>
+                    <span class="firma-persona">Con cariño, para ti.</span>
+                </article>
+
+                <article class="persona-card">
+                    <div class="cinta cinta-rosa">MI PERSONA FAVORITA</div>
+                    <div class="foto-polaroid polaroid-inclinada">
+                        <div class="foto-marco">
+                            <img src="imagen1.jpg" alt="Fotografía de Natzumy" class="foto-persona">
+                            <div class="foto-placeholder">
+                                <span>🌷</span>
+                                <small>Tu fotografía aquí</small>
+                            </div>
+                        </div>
+                        <p class="nombre-foto">Natzumy</p>
+                        <span class="corazon-foto">♥</span>
+                    </div>
+                    <h2>Natzumy 🌷</h2>
+                    <p class="descripcion-persona">
+                       Soy una persona locamente divertida, alegre y detallista. ✨ Aunque a veces no se note, soy muy cariñosa. 🩷 Tengo mis momentos de enojona y floja 🦥, y puedo ser un poco aburrida en algunas cosas... pero así soy yo. 💕
+                    </p>
+                    <span class="firma-persona">Mi casualidad más bonita.</span>
+                </article>
+            </div>
+
+            <div class="futuro-recuerdos">
+                <span class="etiqueta">UN CAPÍTULO QUE TODAVÍA NO TERMINA</span>
+                <div class="simbolo-futuro">
+                    <span>♡</span>
+                    <span class="simbolo-union">∞</span>
+                    <span>♡</span>
+                </div>
+                <h2>Y juntos... todavía nos queda tanto por vivir.</h2>
+                <p>
+                    Todavía nos quedan muchas fotografías por tomar, lugares por conocer
+                    y recuerdos por crear. Esta historia apenas está comenzando...
+                </p>
+                <div class="imagen-futuro">
+    <img src="imagen3.png" alt="Un recuerdo que todavía nos espera">
+    <div class="texto-imagen">
+        <span>✧ UN RECUERDO POR VENIR ✧</span>
+        <p>Algún día, esta imagen será nuestra primera fotografía juntos. 💙</p>
+    </div>
+</div>
+<div class="sellito-azul">OUR<br>STORY</div>
+<div class="estrellitas">✦　✧　✦</div>
+            </div>
+
+            <button onclick="abrirCarta()">Todavía tengo algo que decirte <span>♡</span></button>
+            <div class="pie-pagina">Abner & Natzumy · Un capítulo a la vez. 💙</div>
+        </section>
+
+        <section id="carta" class="pantalla">
+            <div class="numero-pagina">PÁGINA 04 · PALABRAS DESDE EL CORAZÓN</div>
+            <div class="emoji">💌</div>
+            <h1>Una carta para ti</h1>
+            <p class="descripcion">Hay sentimientos que merecen ser escritos...</p>
+
+            <div class="sobre" id="sobre" onclick="revelarCarta()">
+                <div class="papel-sobre"></div>
+                <div class="tapa"></div>
+                <div class="cuerpo-sobre">♥</div>
+                <div class="sello-cera">A<span>♥</span>N</div>
+                <p>Toca el sobre para abrirlo</p>
+            </div>
+
+            <div id="mensajeCarta" class="mensaje-carta oculto">
+                <div class="carta-adorno">❦</div>
+                <p class="fecha-carta">Para Natzumy, con todo mi amor...</p>
+                <h2>Mi amor ❤️</h2>
+                <p>
+                    A veces las palabras se quedan cortas para explicar todo lo que alguien puede llegar a significar en nuestra vida, pero hoy quiero intentarlo con el corazón en la mano. 🥹✍️
+                </p>
+                <p>
+                    Me enamora tu forma de ser, el brillo de tu sonrisa ✨ y cada uno de esos pequeños detalles que quizá tú no notas, pero que para mí te hacen completamente única y perfecta. 🌹 Me encanta compartir cada momento contigo, perderme en tus ojos 👀 y tener la dicha de seguir descubriéndote día tras día. 🦋🩷
+                </p>
+                <p>
+                    No te prometo que todos los días serán perfectos ni fáciles, pero sí te juro que nunca vas a caminar sola y que jamás debes dudar de lo inmensamente importante que eres para mí. 🤝🫂 Mi mayor deseo es ser siempre un motivo para verte sonreír 😊 y recordarte a diario lo valiosa, fuerte y maravillosa que eres. 🌟❤️‍🩹
+                </p>
+                <p>
+                    Preparé todo esto con muchísimo amor porque quería regalarte algo eterno y diferente: un pedacito de mi corazón guardado aquí, un pequeño refugio al que puedas volver siempre que quieras sentirte amada, especial y abrazada por mí. 🥺❤️♾️
+                </p>
+                <div class="cierre-carta">
+                    <h2>Con todo mi cariño, para ti. 💗</h2>
+                    <span>Abner</span>
+                </div>
+                <button onclick="finalizar()">Llegamos a la última sorpresa <span>✧</span></button>
+            </div>
+        </section>
+
+        <section id="final" class="pantalla">
+            <div class="numero-pagina">PÁGINA 05 · Y ESTO ES PARA TI</div>
+            <div class="emoji">🌹</div>
+            <p class="subtitulo">Y antes de terminar...</p>
+            <h1>Quiero dedicarte algo especial</h1>
+            <p class="descripcion">
+                Si pudiera regalarte algo, sería la oportunidad de verte
+                con mis ojos por un instante, para que descubras lo increíble
+                que eres y todo lo bonito que veo en ti. TE AMOOOO ❤️😊
+            </p>
+
+            <div class="corazon-grande">💙</div>
+
+            <div class="seccion-musica">
+                <span class="etiqueta">NUESTRA PEQUEÑA BANDA SONORA</span>
+                <h2>🎵 Canciones para ti</h2>
+                <p>Porque hay canciones que dicen lo que a veces las palabras no pueden expresar. Espero que te gusten. 💕</p>
+
+                <div class="cancion-card">
+                    <div class="disco">♫</div>
+                    <div class="datos-cancion">
+                        <strong>Princesa</strong>
+                        <small>Te dedico esta cancion.... ❤️</small>
+                        <audio id="cancionPrincesa" controls preload="metadata">
+                            <source src="Princesa.mp3" type="audio/mpeg">
+                            Tu navegador no puede reproducir este audio.
+                        </audio>
+                    </div>
+                </div>
+
+                <div class="cancion-card">
+                    <div class="disco disco-azul">♪</div>
+                    <div class="datos-cancion">
+                        <strong>Latin</strong>
+                        <small>Tu cancion favorita. 💙</small>
+                        <audio id="cancionLatin" controls preload="metadata">
+                            <source src="Latin.mp3" type="audio/mpeg">
+                            Tu navegador no puede reproducir este audio.
+                        </audio>
+                    </div>
+                </div>
+                <p class="nota-musica">Cada canción guarda un poquito de lo que siento por ti. 💗</p>
+            </div>
+
+
+            <div class="dedicatoria-final">
+                <div class="separador">✦ ❧ ✦</div>
+                <h2 class="final-texto">Nunca olvides lo mucho que vales. 💗</h2>
+                <p class="firma">Con mucho amor, para alguien especial.</p>
+                <p>
+                    Gracias por llegar a mi vida y transformarla por completo. 🌟 Desde que estás conmigo, cada día tiene más luz, más sentido y más alegría. ☀️🦋 Te amo con toda mi alma 🩷 y te prometo que lo haré siempre. ♾️💍
+                </p>
+                <p>
+                    No importa lo que pase ni qué tan difíciles se pongan los días, yo siempre voy a estar ahí para ti, sosteniendo tu mano 🤝 y cuidando tu corazón. 🩷🫂 Eres lo mejor que me ha pasado y quiero que sepas que no te cambiaría ni te perdería por nada en este mundo. 🌎✨ Mi único deseo es seguir caminando a tu lado, cumpliendo sueños juntos 🌠 y amándote por el resto de mi vida... siempre. 🥺❤️
+                </p>
+                <h2 class="te-amo">TE AMOOOO ❤️🥺</h2>
+                <p class="firma-final">Abner <span>♥</span> Natzumy</p>
+                <div class="cierre-universo">FIN... O MEJOR DICHO, EL COMIENZO. ✨</div>
+            </div>
+        </section>
+
+        <footer class="pie-general">
+            Hecho por Abner, especialmente para Natzumy <span>♥</span>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
